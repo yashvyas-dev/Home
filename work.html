@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Work &amp; Case Studies — Yash Vyas | Shopify &amp; E-Commerce Developer</title>
+  <meta name="description" content="Detailed Shopify e-commerce case studies by Yash Vyas: WooCommerce migrations, custom Liquid development, CRO overhauls, and app integrations.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=11">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Yash Vyas Home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Yash Vyas</span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="index.html">Home</a>
+        <a href="index.html#about">About</a>
+        <a href="index.html#experience">Experience</a>
+        <a href="index.html#skills">Skills</a>
+        <a href="work.html" class="target-current" aria-current="page">Work</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button
+        id="drawer-open"
+        class="menu-toggle"
+        type="button"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-drawer"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+          <line x1="3" y1="6" x2="21" y2="6"></line>
+          <line x1="3" y1="12" x2="21" y2="12"></line>
+          <line x1="3" y1="18" x2="21" y2="18"></line>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <dialog class="Drawer" id="mobile-drawer" aria-label="Mobile navigation">
+    <div class="Drawer-scroller">
+      <nav class="Drawer-sheet" aria-label="Mobile navigation links">
+        <div class="Drawer-header">
+          <span class="Drawer-title">Yash Vyas</span>
+          <button id="drawer-close" class="Drawer-close" type="button" aria-label="Close navigation menu" autofocus>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+        <ul class="Drawer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="index.html#about">About</a></li>
+          <li><a href="index.html#experience">Experience</a></li>
+          <li><a href="index.html#skills">Skills</a></li>
+          <li><a href="work.html">Work</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </dialog>
+
+  <main id="main-content">
+    <!-- Work Hero -->
+    <section class="hero work-hero section" tabindex="-1">
+      <div class="container hero-inner">
+        <span class="section-eyebrow reveal">Shopify Portfolio</span>
+        <h1 class="hero-title reveal">Selected Storefront Work</h1>
+        <p class="hero-tagline reveal">
+          A closer look at 7 D2C Shopify engagements—covering zero-loss WooCommerce migrations, custom Liquid engineering, CRO overhauls, and live storefront builds.
+        </p>
+
+        <div class="filter-group reveal" role="group" aria-label="Filter case studies by focus area">
+          <button type="button" class="filter-btn is-active" data-filter="all" aria-pressed="true">All (7)</button>
+          <button type="button" class="filter-btn" data-filter="migration" aria-pressed="false">Migrations</button>
+          <button type="button" class="filter-btn" data-filter="cro" aria-pressed="false">CRO &amp; UI/UX</button>
+          <button type="button" class="filter-btn" data-filter="integrations" aria-pressed="false">Maintenance &amp; Apps</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Detailed Case Studies -->
+    <section class="section section-tinted" id="case-studies" tabindex="-1">
+      <div class="container case-study-list">
+        <!-- 1. Esma -->
+        <article class="case-study-card project-card reveal" data-categories="migration cro">
+          <div class="case-preview-bar">
+            <div class="case-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="case-domain">esmastore.com</span>
+            <span class="project-theme project-theme-shopify">Shopify Prestige (Official)</span>
+          </div>
+
+          <div class="case-body">
+            <div class="case-header">
+              <span class="project-type">01 · Migration &amp; Conversion Optimization</span>
+              <h2 class="case-title">Esma</h2>
+            </div>
+
+            <div class="case-columns">
+              <div class="case-block">
+                <h3>The Challenge</h3>
+                <p>
+                  Esma needed to move off a legacy WordPress + WooCommerce environment onto a scalable, premium Shopify storefront that preserved historical customer and order data while introducing advanced CRO and reporting capabilities.
+                </p>
+              </div>
+              <div class="case-block">
+                <h3>The Solution</h3>
+                <ul>
+                  <li><strong>Platform Migration:</strong> Transferred customer data, order history, and product catalogs from WooCommerce to Shopify with zero downtime or data loss.</li>
+                  <li><strong>Storefront &amp; CRO:</strong> Rebuilt the storefront on Shopify Prestige and engineered custom checkout button logic to lift Add-to-Cart (ATC) rates.</li>
+                  <li><strong>Business Intelligence:</strong> Built custom Analytics Reports tailored to core business KPIs.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="case-deliverables">
+              <span class="deliverable-label">Key Deliverables:</span>
+              <div class="project-tags">
+                <span>Zero-Loss Migration</span>
+                <span>Prestige Architecture</span>
+                <span>Custom ATC Logic</span>
+                <span>KPI Reporting</span>
+              </div>
+              <a href="https://esmastore.com/" target="_blank" rel="noopener noreferrer" class="case-live-btn">
+                Visit Live Store <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 2. Neenu's Natural -->
+        <article class="case-study-card project-card reveal" data-categories="cro integrations">
+          <div class="case-preview-bar">
+            <div class="case-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="case-domain">neenusnatural.com</span>
+            <span class="project-theme project-theme-shopify">Kalles (Themeforest)</span>
+          </div>
+
+          <div class="case-body">
+            <div class="case-header">
+              <span class="project-type">02 · SEO Growth &amp; Social Commerce</span>
+              <h2 class="case-title">Neenu's Natural</h2>
+            </div>
+
+            <div class="case-columns">
+              <div class="case-block">
+                <h3>The Challenge</h3>
+                <p>
+                  Neenu's Natural required a high-performance storefront capable of bespoke UI modifications, aggressive organic search growth, and seamless conversational commerce across social channels.
+                </p>
+              </div>
+              <div class="case-block">
+                <h3>The Solution</h3>
+                <ul>
+                  <li><strong>Custom Liquid Engineering:</strong> Extended the Kalles theme with custom Liquid scripting for unique UI elements and dynamic, interactive text.</li>
+                  <li><strong>SEO Overhaul:</strong> Executed an On-Page SEO campaign optimizing metadata across 100+ product and collection pages.</li>
+                  <li><strong>Social Commerce:</strong> Integrated WhatsApp Sales Channels and Instagram directly into the purchase funnel.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="case-deliverables">
+              <span class="deliverable-label">Key Deliverables:</span>
+              <div class="project-tags">
+                <span>100+ SEO Pages</span>
+                <span>Custom Liquid UI</span>
+                <span>WhatsApp &amp; IG Funnel</span>
+              </div>
+              <a href="https://neenusnatural.com/" target="_blank" rel="noopener noreferrer" class="case-live-btn">
+                Visit Live Store <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 3. Dolcy -->
+        <article class="case-study-card project-card reveal" data-categories="cro integrations">
+          <div class="case-preview-bar">
+            <div class="case-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="case-domain">dolcy.in</span>
+            <span class="project-theme project-theme-shopify">Shopify Prestige (Official)</span>
+          </div>
+
+          <div class="case-body">
+            <div class="case-header">
+              <span class="project-type">03 · UI/UX Revamp &amp; Media-Rich Experience</span>
+              <h2 class="case-title">Dolcy</h2>
+            </div>
+
+            <div class="case-columns">
+              <div class="case-block">
+                <h3>The Challenge</h3>
+                <p>
+                  Dolcy needed a strategic storefront overhaul to modernize navigation, increase retention, and bring dynamic video-first storytelling directly onto product pages.
+                </p>
+              </div>
+              <div class="case-block">
+                <h3>The Solution</h3>
+                <ul>
+                  <li><strong>Prestige Revamp:</strong> Redesigned site layout and navigation hierarchy for visual clarity and ease of discovery.</li>
+                  <li><strong>Rich Media Integration:</strong> Added Picture-in-Picture (PiP) video and Instagram-style story widgets directly onto the storefront.</li>
+                  <li><strong>Fast Checkout &amp; Retargeting:</strong> Integrated Pragma one-click checkout and configured custom analytics segments.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="case-deliverables">
+              <span class="deliverable-label">Key Deliverables:</span>
+              <div class="project-tags">
+                <span>PiP Video &amp; Stories</span>
+                <span>Pragma Checkout</span>
+                <span>Retargeting Segments</span>
+              </div>
+              <a href="https://www.dolcy.in/" target="_blank" rel="noopener noreferrer" class="case-live-btn">
+                Visit Live Store <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 4. 260 Sample Sale -->
+        <article class="case-study-card project-card reveal" data-categories="integrations">
+          <div class="case-preview-bar">
+            <div class="case-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="case-domain">260samplesale.com</span>
+            <span class="project-theme project-theme-shopify">Dawn (Heavily Customized)</span>
+          </div>
+
+          <div class="case-body">
+            <div class="case-header">
+              <span class="project-type">04 · Maintenance, Bug Fixing &amp; Loyalty</span>
+              <h2 class="case-title">260 Sample Sale (US B2C)</h2>
+            </div>
+
+            <div class="case-columns">
+              <div class="case-block">
+                <h3>The Challenge</h3>
+                <p>
+                  The brand faced accumulated technical debt, over 40 distinct store and checkout bugs hurting conversion, and disconnected retention email channels during high-volume sample sale events.
+                </p>
+              </div>
+              <div class="case-block">
+                <h3>The Solution</h3>
+                <ul>
+                  <li><strong>Bug Resolution:</strong> Audited and resolved 40+ critical technical bugs affecting checkout and user conversion.</li>
+                  <li><strong>Custom Dawn Architecture:</strong> Tailored Dawn Liquid templates to refine core UI layouts.</li>
+                  <li><strong>Loyalty &amp; Email:</strong> Integrated Yotpo customer reward memberships and redesigned lifecycle emails with custom HTML templates.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="case-deliverables">
+              <span class="deliverable-label">Key Deliverables:</span>
+              <div class="project-tags">
+                <span>40+ Bugs Resolved</span>
+                <span>Custom Dawn</span>
+                <span>Yotpo Loyalty</span>
+                <span>HTML Email Templates</span>
+              </div>
+              <a href="https://260samplesale.com/" target="_blank" rel="noopener noreferrer" class="case-live-btn">
+                Visit Live Store <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 5. Sunny Side Up -->
+        <article class="case-study-card project-card reveal" data-categories="cro">
+          <div class="case-preview-bar">
+            <div class="case-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="case-domain">sunnysideupkidz.com</span>
+            <span class="project-theme project-theme-shopify">Eurus</span>
+          </div>
+
+          <div class="case-body">
+            <div class="case-header">
+              <span class="project-type">05 · Gross Sales Growth &amp; UI/UX Overhaul</span>
+              <h2 class="case-title">Sunny Side Up</h2>
+            </div>
+
+            <div class="case-columns">
+              <div class="case-block">
+                <h3>The Challenge</h3>
+                <p>
+                  Header hierarchy friction, low-contrast icons over pastel lifestyle imagery, rigid collection grids, and cluttered product detail pages were slowing down mobile discovery and purchase conversion.
+                </p>
+              </div>
+              <div class="case-block">
+                <h3>The Solution</h3>
+                <ul>
+                  <li><strong>Contrast &amp; Navigation:</strong> Restructured header backgrounds and typography contrast; replaced rigid grids with a mobile horizontal slider featuring circular category images.</li>
+                  <li><strong>PDP &amp; Cart Drawer:</strong> Strengthened offer badges, streamlined size selection with sticky Add-to-Cart logic, and refined the cart drawer to highlight multi-item discounts.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="case-deliverables">
+              <span class="deliverable-label">Key Deliverables:</span>
+              <div class="project-tags">
+                <span>Eurus Theme</span>
+                <span>Mobile Slider UX</span>
+                <span>Sticky Add-to-Cart</span>
+                <span>Cart Drawer CRO</span>
+              </div>
+              <a href="https://sunnysideupkidz.com/" target="_blank" rel="noopener noreferrer" class="case-live-btn">
+                Visit Live Store <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 6. Plotiv -->
+        <article class="case-study-card project-card reveal" data-categories="migration cro integrations">
+          <div class="case-preview-bar">
+            <div class="case-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="case-domain">plotiv.com</span>
+            <span class="project-theme project-theme-shopify">Horizon</span>
+          </div>
+
+          <div class="case-body">
+            <div class="case-header">
+              <span class="project-type">06 · Platform Migration &amp; Interactive Funnels</span>
+              <h2 class="case-title">Plotiv</h2>
+            </div>
+
+            <div class="case-columns">
+              <div class="case-block">
+                <h3>The Challenge</h3>
+                <p>
+                  Plotiv operated on a legacy WordPress + WooCommerce setup and needed a modern Shopify storefront with structured data migration, custom page makeovers, an interactive recommendation quiz, and Indian payment/logistics integrations.
+                </p>
+              </div>
+              <div class="case-block">
+                <h3>The Solution</h3>
+                <ul>
+                  <li><strong>Migration &amp; AI Assets:</strong> Migrated the catalog to Shopify Horizon and used AI-assisted workflows to refine product banners and custom USP icon imagery.</li>
+                  <li><strong>Interactive Quiz &amp; Apps:</strong> Built a product recommendation quiz with email lead capture and integrated 'Watch &amp; Buy' video widgets.</li>
+                  <li><strong>Checkout &amp; Logistics:</strong> Integrated Razorpay via Shopflo alongside Shiprocket fulfillment workflows.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="case-deliverables">
+              <span class="deliverable-label">Key Deliverables:</span>
+              <div class="project-tags">
+                <span>Woo-to-Shopify</span>
+                <span>Custom Quiz Funnel</span>
+                <span>AI Brand Assets</span>
+                <span>Shopflo &amp; Shiprocket</span>
+              </div>
+              <a href="https://plotiv.com/" target="_blank" rel="noopener noreferrer" class="case-live-btn">
+                Visit Live Store <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <!-- 7. Eternea -->
+        <article class="case-study-card project-card reveal" data-categories="cro integrations">
+          <div class="case-preview-bar">
+            <div class="case-dots" aria-hidden="true">
+              <span></span><span></span><span></span>
+            </div>
+            <span class="case-domain">eternea.in</span>
+            <span class="project-theme project-theme-shopify">Horizon(Fabric)</span>
+          </div>
+
+          <div class="case-body">
+            <div class="case-header">
+              <span class="project-type">07 · AI Image Generation &amp; Live Storefront</span>
+              <h2 class="case-title">Eternea</h2>
+            </div>
+
+            <div class="case-columns">
+              <div class="case-block">
+                <h3>Overview</h3>
+                <p>
+                  Live D2C Shopify storefront where the primary focus was producing cohesive AI-generated product, lifestyle, and campaign imagery integrated seamlessly into the Horizon(Fabric) storefront.
+                </p>
+              </div>
+              <div class="case-block">
+                <h3>Highlights</h3>
+                <ul>
+                  <li><strong>AI Image Generation:</strong> Created brand-aligned product visuals, lifestyle scenes, and promotional banners using tuned AI workflows.</li>
+                  <li><strong>Storefront Integration:</strong> Placed high-converting visual assets across PDPs and hero sections for a unified shopping experience.</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="case-deliverables">
+              <span class="deliverable-label">Key Deliverables:</span>
+              <div class="project-tags">
+                <span>AI Image Generation</span>
+                <span>Brand Visuals</span>
+                <span>Horizon(Fabric)</span>
+                <span>Live Storefront</span>
+              </div>
+              <a href="https://eternea.in/" target="_blank" rel="noopener noreferrer" class="case-live-btn">
+                Visit Live Store <span aria-hidden="true">&nearr;</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section" tabindex="-1">
+      <div class="container contact-inner">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">Contact</span>
+          <h2 class="section-title">Let's Work Together</h2>
+          <p class="contact-lead">
+            Need a dedicated Shopify developer for theme customizations, store migrations, CRO, or AI-generated storefront visuals? Reach out directly.
+          </p>
+        </div>
+
+        <div class="contact-actions reveal">
+          <a
+            href="https://wa.me/918732962790?text=Hi%20Yash%2C%20I%27d%20like%20to%20discuss%20a%20Shopify%20project."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+            </svg>
+            <span>Chat on WhatsApp</span>
+          </a>
+
+          <a
+            href="https://calendar.app.google/C6Bhq5ycUMyK2kLz8"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-schedule"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <span>Schedule a Meeting</span>
+          </a>
+        </div>
+
+        <div class="contact-icons reveal">
+          <a
+            href="mailto:vyl000167@gmail.com"
+            class="icon-link"
+            aria-label="Email Yash Vyas at vyl000167@gmail.com"
+            title="vyl000167@gmail.com"
+          >
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+              <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+            </svg>
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/vyas-yash-814a94131"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="icon-link"
+            aria-label="Yash Vyas on LinkedIn"
+            title="LinkedIn"
+          >
+            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="current-year">2026</span> Yash Vyas. All rights reserved.</p>
+      <p class="footer-note">Available for freelance Shopify &amp; D2C e-commerce projects.</p>
+    </div>
+  </footer>
+
+  <script src="script.js" type="module"></script>
+</body>
+</html>
