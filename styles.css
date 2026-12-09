@@ -214,6 +214,9 @@ body {
   display: none;
   align-items: center;
   gap: 28px;
+}
+
+.desktop-nav:not([data-page="work"]) {
   scroll-target-group: auto;
 }
 

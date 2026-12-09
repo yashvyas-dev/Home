@@ -1,8 +1,27 @@
-// 1. Scrollspy (Native CSS scroll-target-group + IntersectionObserver fallback)
+// 1. Scrollspy (Native CSS scroll-target-group on index + IntersectionObserver on work.html)
+const desktopNav = document.querySelector('.desktop-nav');
 const navLinks = document.querySelectorAll('.desktop-nav a');
 const sections = document.querySelectorAll('main section[id]');
 
-if (CSS.supports('scroll-target-group: auto')) {
+if (desktopNav?.dataset.page === 'work') {
+  const workLink = desktopNav.querySelector('a[href="work.html"]');
+  const contactLink = desktopNav.querySelector('a[href="#contact"]');
+  const contactSection = document.getElementById('contact');
+
+  if (workLink && contactLink && contactSection) {
+    const workSpy = new IntersectionObserver(
+      (entries) => {
+        const isContactVisible = entries.some((entry) => entry.isIntersecting);
+        workLink.classList.toggle('target-current', !isContactVisible);
+        workLink.setAttribute('aria-current', !isContactVisible ? 'page' : 'false');
+        contactLink.classList.toggle('target-current', isContactVisible);
+        contactLink.setAttribute('aria-current', isContactVisible ? 'true' : 'false');
+      },
+      { threshold: 0.35 }
+    );
+    workSpy.observe(contactSection);
+  }
+} else if (CSS.supports('scroll-target-group: auto')) {
   const syncAriaCurrent = () => {
     const currentLink = document.querySelector('.desktop-nav a:target-current');
     navLinks.forEach((link) => {
